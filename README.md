@@ -68,9 +68,27 @@ Prior releases are available from the repository's [release tags](https://github
 ---
 
 ## Issues
-Found a bug or want to suggest an enhancement? Check out previously logged 
-[Issues](https://github.com/NENA911/ADM12Templates/issues). If you don't see 
-what you're looking for, feel free to submit a new issue.
+
+Found a bug or want to suggest an enhancement? Check out previously logged
+[Issues](https://github.com/NENA911/ADM12templates/issues). If you don't see
+what you're looking for, feel free to submit a new issue. Anyone may submit
+an issue; NENA working group membership is not required.
+
+Issues are labeled with one of the following types:
+
+| Label | Use for |
+|---|---|
+| Technical Support | A general question about interpretation of the Artifact |
+| Contribution | A contribution submitted during development of a NENA document |
+| Feature Request | A feature not accounted for in the current version of an Artifact |
+| Fix | A bug report in a published Artifact; typically generates a corrigendum |
+| Editorial | A scrivener's error in a non-technical portion of an Artifact |
+
+GitHub Issues are not a substitute for formal comments on a NENA document.
+Issues within the scope of an active working group charter are addressed by
+that working group. Issues outside that scope may result in a Future Work
+item, a NENA Issue Submission Form (ISF), an erratum, or a corrigendum. The
+Repository Owner reviews every issue and provides feedback.
 
 ---
 

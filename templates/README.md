@@ -70,11 +70,28 @@ Prior releases are available from the repository's release tags.
 ---
 
 ## Issues
-Found a bug or want to suggest an enhancement? Check out previously logged 
-[Issues](https://github.com/NENA911/NG911GISDataModel/issues). If you don't see 
-what you're looking for, feel free to submit a new issue.
 
-**Subject to change when Issues handling is resolved in ADM-012.**
+<!-- NENA-ADM-012.2 Section 6.1: Anybody may create an issue. Issues SHOULD be assigned a label corresponding to one of the allowed Issue types. GitHub Issues SHALL NOT be used as a substitute for formal comments. The Repository Owner SHALL shepherd all GitHub Issues received through the appropriate process and SHALL provide or facilitate feedback for all GitHub Issues received. Update the Issues link below to this repository. -->
+Found a bug or want to suggest an enhancement? Check out previously logged
+<mark>[Issues](https://github.com/NENA911/NG911GISDataModel/issues)</mark>. If you don't see
+what you're looking for, feel free to submit a new issue. Anyone may submit
+an issue; NENA working group membership is not required.
+
+Issues are labeled with one of the following types:
+
+| Label | Use for |
+|---|---|
+| Technical Support | A general question about interpretation of the Artifact |
+| Contribution | A contribution submitted during development of a NENA document |
+| Feature Request | A feature not accounted for in the current version of an Artifact |
+| Fix | A bug report in a published Artifact; typically generates a corrigendum |
+| Editorial | A scrivener's error in a non-technical portion of an Artifact |
+
+GitHub Issues are not a substitute for formal comments on a NENA document.
+Issues within the scope of an active working group charter are addressed by
+that working group. Issues outside that scope may result in a Future Work
+item, a NENA Issue Submission Form (ISF), an erratum, or a corrigendum. The
+Repository Owner reviews every issue and provides feedback.
 
 ---
 
