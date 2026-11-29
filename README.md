@@ -61,9 +61,17 @@ the repository. Then customize each file in accordance with NENA-ADM-012.2-202Y:
 5. **.gitignore**: Uncomment the language sections that apply and add any
    repository-specific entries (Section 10).
 
-The Repository Contacts also configure the following GitHub repository settings,
-which cannot be carried in template files:
+The following cannot be carried in template files.
 
+Repository Owner (the working group chair or co-chairs):
+
+* **Repository Contacts**: Designate at least two Repository Contacts and notify NENA Committee
+  Resource Management (CRM) of any changes (Section 2.1).
+* **Notifications**: Set Watch to "All Activity" on the repository (Section 2).
+
+Repository Contacts:
+
+* **Notifications**: Set Watch to "All Activity" on the repository (Section 2.1).
 * **Branch protection**: Prevent direct pushes to `main`; all changes are
   merged by Pull Request (Sections 1.4 and 1.5).
 * **Topics** (Section 6.2): `nena`; each associated NENA document without a
