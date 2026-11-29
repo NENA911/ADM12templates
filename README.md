@@ -12,6 +12,7 @@ This repository contains template markdown files for use with NENA artifact repo
 * [Change Log](#change-log)
 * [Issues](#issues)
 * [Contributing](#contributing)
+* [Known Issues](#known-issues)
 * [Associated Documents](#associated-documents)
 * [Other References](#other-references)
 * [License](#license)
@@ -127,6 +128,22 @@ to submit comments while documents are under revision or review. More informatio
 ### License of contributed code
 By contributing your code, you agree to license your contribution under the 
 terms of the [Apache License 2.0](LICENSE.md).
+
+---
+
+## Known Issues
+
+Open items in the NENA-ADM-012.2 draft for resolution by the Interface
+Specification Development Working Group:
+
+1. **Optional use of GitHub Issues (Section 6.1).** Section 6.1 permits
+   working groups to use GitHub Issues for discussion beyond the Artifacts
+   (MAY), and Section 10.1 refers to "whether GitHub Issues are accepted,"
+   but Sections 2 and 6.1 impose unconditional Repository Owner duties for
+   all Issues received. Proposed clarification: "Repository Owners MAY
+   disable GitHub Issues; if Issues are enabled, the following requirements
+   apply." The README template's Issues section offers both options pending
+   resolution.
 
 ---
 
