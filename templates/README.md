@@ -50,15 +50,16 @@
 ## Owner
 
 <!-- NENA-ADM-012.2 Section 10.1: The <owner information> section MUST identify the owner of the repository and provide contact information for how to contact the owner. -->
+<!-- NENA-ADM-012.2 Section 2: The Repository Owner is normally the working group that created the repo, or its successor. Section 2.1: NENA SHALL maintain a distribution list for Repository Contacts. Replace the highlighted Working Group name and URL, and the distribution list address. -->
 
 The owner of this repository approves all changes to the repository.
 
 This repository is owned by the 
-<mark>[Data Structures & Management Committee](https://www.nena.org/page/DataStructures).</mark>
+<mark>[Working Group name](https://www.nena.org/page/WorkingGroupPage)</mark>.
 
 **Contact:**
 
-<mark>[NENA Data Stuctures Committee](https://www.nena.org/page/DataStructures)</mark>
+<mark>[Repository Contacts](mailto:repository-contacts@nena.org)</mark>
 
 ---
 
