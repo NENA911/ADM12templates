@@ -44,10 +44,37 @@ The content of this repository is non-normative. The templates it contains are n
 
 ## Usage
 
-When creating a new artifact repository, authors should include the four 
-markdown files found in the `templates` directory in the root of the 
-repository. Each template file MUST be customized in accordance with 
-NENA-ADM-012.2-202Y.
+To create or update a NENA repository, copy the entire contents of the
+`templates` folder, including `.github/` and `.gitignore`, into the root of
+the repository. Then customize each file in accordance with NENA-ADM-012.2-202Y:
+
+1. **README.md**: Replace every highlighted placeholder. A hidden comment under
+   each heading quotes the governing NENA-ADM-012.2 rule.
+   * Normative Status: keep one of the two statements (Section 8).
+   * Issues: keep Option A (GitHub Issues accepted) or Option B (not accepted)
+     (Section 6.1). If Option B, delete the `.github/ISSUE_TEMPLATE` folder.
+2. **CHANGELOG.md**: Record each release (Sections 7 and 10.4).
+3. **NOTICE.md**: Replace `[yyyy]` with the current year, and update it with
+   any change to the Artifact (Section 10.3).
+4. **LICENSE.md**: Leave unchanged unless a different license has been
+   approved by the DSC and NENA legal counsel (Section 9).
+5. **.gitignore**: Uncomment the language sections that apply and add any
+   repository-specific entries (Section 10).
+
+The Repository Contacts also configure the following GitHub repository settings,
+which cannot be carried in template files:
+
+* **Branch protection**: Prevent direct pushes to `main`; all changes are
+  merged by Pull Request (Sections 1.4 and 1.5).
+* **Topics** (Section 6.2): `nena`; each associated NENA document without a
+  version number (e.g., `nena-sta-010`); `911` and `9-1-1` for repositories
+  associated with 9-1-1; `ng911` and `ng9-1-1` for repositories associated
+  with NG9-1-1; and any programming languages or data formats used.
+* **Issue labels** (Option A only): Create the labels `Technical Support`,
+  `Contribution`, `Feature Request`, `Fix`, and `Editorial` so the issue
+  templates can apply them (Section 6.1).
+
+Topics for this repository: `nena`, `nena-adm-012`.
 
 ---
 
