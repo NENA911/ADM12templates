@@ -28,19 +28,28 @@ The content of this repository is non-normative. The templates it contains are n
 ---
 
 ## Folders and Files
-* [README.md](templates/README.md) - The template README.md for the repository.
-* [NOTICE.md](templates/NOTICE.md) - The template license NOTICE.md for the repository.
-* [LICENSE.md](templates/LICENSE.md) - The template license for the repository.
-* [CHANGELOG.md](templates/CHANGELOG.md) - The template CHANGELOG for the repository.
-* [.github/ISSUE_TEMPLATE](templates/.github/ISSUE_TEMPLATE) - Template GitHub issue templates, one per issue type.
-* [.github/pull_request_template.md](templates/.github/pull_request_template.md) - The template pull request template for the repository.
-* [.gitignore](templates/.gitignore) - The template .gitignore for the repository.
-* [README.md](README.md) - This document.
-* [NOTICE.md](NOTICE.md) - Notice for this repository.
-* [LICENSE.md](LICENSE.md) - License for the repository.
-* [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
-* [.github/pull_request_template.md](.github/pull_request_template.md) - Pull request template for this repository.
+
+* [.github/](.github)
+  * [pull_request_template.md](.github/pull_request_template.md) - Pull request template for this repository.
+* [templates/](templates) - Files to copy into the root of a new NENA repository.
+  * [.github/](templates/.github)
+    * [ISSUE_TEMPLATE/](templates/.github/ISSUE_TEMPLATE) - Template GitHub issue templates, one per issue type.
+      * [contribution.md](templates/.github/ISSUE_TEMPLATE/contribution.md)
+      * [editorial.md](templates/.github/ISSUE_TEMPLATE/editorial.md)
+      * [feature-request.md](templates/.github/ISSUE_TEMPLATE/feature-request.md)
+      * [fix.md](templates/.github/ISSUE_TEMPLATE/fix.md)
+      * [technical-support.md](templates/.github/ISSUE_TEMPLATE/technical-support.md)
+    * [pull_request_template.md](templates/.github/pull_request_template.md) - Template pull request template.
+  * [.gitignore](templates/.gitignore) - Template .gitignore.
+  * [CHANGELOG.md](templates/CHANGELOG.md) - Template CHANGELOG.
+  * [LICENSE.md](templates/LICENSE.md) - Template license.
+  * [NOTICE.md](templates/NOTICE.md) - Template license notice.
+  * [README.md](templates/README.md) - Template README.
 * [.gitignore](.gitignore) - Files excluded from version control for this repository.
+* [CHANGELOG.md](CHANGELOG.md) - Changelog for this repository.
+* [LICENSE.md](LICENSE.md) - License for this repository.
+* [NOTICE.md](NOTICE.md) - Notice for this repository.
+* [README.md](README.md) - This document.
 
 ---
 
