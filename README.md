@@ -127,6 +127,13 @@ Specification Development Working Group:
    apply." The README template's Issues section offers both options pending
    resolution.
 
+2. **Errata branch naming (Section 12.4.5).** Errata/Corrigenda Process
+   Initialization step 4 requires the branch to be named `errata/<STD-VER>`,
+   but its example is `corrigendum/NENA-STA-010.3f`. The working group should
+   either correct the example to `errata/NENA-STA-010.3f` or, since footnote 3
+   distinguishes errata from corrigenda, specify both prefixes (`errata/` for
+   errata, `corrigendum/` for corrigenda).
+
 ---
 
 ## Associated Documents
