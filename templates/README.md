@@ -1,5 +1,6 @@
 # <mark>Title</mark>
 
+<!-- NENA-ADM-012.2 Section 10.1: The <description> section SHOULD describe the purpose of the repository. -->
 <mark>Description</mark>
 
 ---
@@ -29,11 +30,15 @@
 
 ## Usage
 
+<!-- NENA-ADM-012.2 Section 10.1: The <usage> section SHOULD include an explanation of how the repository is expected to be used. Example commands and workflow are RECOMMENDED. -->
+
 <mark>Usage instructions</mark>
 
 ---
 
 ## Owner
+
+<!-- NENA-ADM-012.2 Section 10.1: The <owner information> section MUST identify the owner of the repository and provide contact information for how to contact the owner. -->
 
 The owner of this repository approves all changes to the repository.
 
@@ -56,6 +61,8 @@ what you're looking for, feel free to submit a new issue.
 ---
 
 ## Contributing
+
+<!-- NENA-ADM-012.2 Section 10.1: The <contribution instructions> SHOULD document how to contact the NENA Repository Contacts. It SHOULD also include an explanation of how to report issues (e.g., whether GitHub Issues are accepted, or how to contact NENA for an ISF submission, etc.). -->
 
 The NENA Example Working Group welcomes contributions from anyone and 
 everyone. There are many ways you can contribute to this repository.
@@ -94,6 +101,8 @@ terms of the [Apache License 2.0](LICENSE.md).
 
 ## Associated Documents
 
+<!-- NENA-ADM-012.2 Section 10.1: The <associated documents> section MUST identify the NENA document ID and full title of the NENA document or documents that are associated with the content of the repository. -->
+
 - <mark>Associated Document</mark>
 - <mark>Associated Document</mark>
 - <mark>Associated Document</mark>
@@ -102,6 +111,8 @@ terms of the [Apache License 2.0](LICENSE.md).
 
 ## Other References
 
+<!-- NENA-ADM-012.2 Section 10.1: The <other references> section SHOULD include references to non-NENA documents that users of the repository may find useful. This section MAY be omitted if there are no non-NENA references relevant to the repository. -->
+
 - <mark>Other Reference</mark>
 - <mark>Other Reference</mark>
 - <mark>Other Reference</mark>
@@ -109,6 +120,8 @@ terms of the [Apache License 2.0](LICENSE.md).
 ---
 
 ## License
+
+<!-- NENA-ADM-012.2 Section 10.1: The License information section SHOULD be included as presented in the template. -->
 
 This repository is licensed under the [Apache License 2.0](LICENSE.md).
 See [NOTICE.md](NOTICE.md) for the copyright and license notice.
