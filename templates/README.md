@@ -9,7 +9,7 @@
 * [Folders and Files](#folders-and-files)
 * [Usage](#usage)
 * [Owner](#owner)
-* [Version History](#version-history)
+* [Change Log](#change-log)
 * [Issues](#issues)
 * [Contributing](#contributing)
 * [Associated Documents](#associated-documents)
@@ -48,6 +48,14 @@ This repository is owned by the
 **Contact:**
 
 <mark>[NENA Data Stuctures Committee](https://www.nena.org/page/DataStructures)</mark>
+
+---
+
+## Change Log
+
+<!-- NENA-ADM-012.2 Section 7: Each release SHALL be recorded in a CHANGELOG.md file in the repository. Prior version history is available by browsing release tags. -->
+Each release of this repository is recorded in [CHANGELOG.md](CHANGELOG.md), most recent first.
+Prior releases are available from the repository's release tags.
 
 ---
 

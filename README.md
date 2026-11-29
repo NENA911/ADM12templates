@@ -8,7 +8,7 @@ This repository contains template markdown files for use with NENA artifact repo
 * [Folders and Files](#folders-and-files)
 * [Usage](#usage)
 * [Owner](#owner)
-* [Version History](#version-history)
+* [Change Log](#change-log)
 * [Issues](#issues)
 * [Contributing](#contributing)
 * [Associated Documents](#associated-documents)
@@ -50,6 +50,13 @@ This repository is owned by the
 **Contact:**
 
 [Interface Specification Development Working Group Repository Contacts](mailto:adm12templates-contacts@nena.org)
+
+---
+
+## Change Log
+
+Each release of this repository is recorded in [CHANGELOG.md](CHANGELOG.md), most recent first.
+Prior releases are available from the repository's [release tags](https://github.com/NENA911/ADM12templates/tags).
 
 ---
 
