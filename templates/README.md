@@ -21,7 +21,7 @@
 ## Folders and Files
 * [README.md](README.md) - This document.
 * [NOTICE.md](NOTICE.md)- Notice for this repository.
-* [LICENSE.txt](LICENSE.txt) - License  for the repository.
+* [LICENSE.md](LICENSE.md) - License  for the repository.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
 
 ---
