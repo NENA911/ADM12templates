@@ -32,6 +32,7 @@
 
 ## Folders and Files
 * [README.md](README.md) - This document.
+* [.github/ISSUE_TEMPLATE](.github/ISSUE_TEMPLATE) - GitHub issue templates, one per NENA-ADM-012.2 Section 6.1 issue type. Delete this folder if the repository does not accept GitHub Issues.
 * [NOTICE.md](NOTICE.md)- Notice for this repository.
 * [LICENSE.md](LICENSE.md) - License  for the repository.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
