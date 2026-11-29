@@ -242,6 +242,16 @@ Specification Development Working Group:
    activity on the repository. The Repository Owner's contact information
    SHALL be a NENA-maintained working group distribution list."
 
+6. **Squash merges and review tag traceability (Sections 3.2 and 12.4.5).**
+   Publication squash-merges the Development Branch into the Main Branch and
+   then deletes the Development Branch. Review-tagged commits remain
+   reachable through their tags but are not part of the Main Branch history,
+   so there is no Git-level link between the final review-complete commit
+   and the release commit. Publication steps that follow the last review
+   (CHANGELOG.md entry, version identifiers) also mean the release commit
+   can differ from the reviewed commit. The working group should decide
+   whether this requires clarification.
+
 ---
 
 ## Associated Documents
