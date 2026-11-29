@@ -136,6 +136,26 @@ Specification Development Working Group:
    distinguishes errata from corrigenda, specify both prefixes (`errata/` for
    errata, `corrigendum/` for corrigenda).
 
+3. **Stale cross-references and structure.** The following internal
+   references do not match the draft's current section numbering:
+
+   | Location | Current text | Should reference |
+   |---|---|---|
+   | Section 1 | see Section "Readme" | Section 10.1 README.md Contents |
+   | Section 1.2 (Git Terms) | specified in section 14.1 | Git Terms table in Section 15 |
+   | Section 10 | Example templates are provided in Section 13 | Section 14 Dependencies (Table 14-1) |
+   | Section 10.1 | as presented in the template above | No template appears in the document; reference Table 14-1 |
+   | Section 10.2 | per Section 8 Licensing Terms | Section 9 Licensing Terms |
+   | Section 10.2, 10.3 | template introduced in Section 13 Dependencies | Section 14 Dependencies |
+   | Section 10.4 | Artifact described in Section 13 | Section 14 Dependencies |
+   | Section 12.1 | Section 16 Abbreviations, Terms, and Definitions | Section 15 |
+   | Section 12.4.5 Document Reviews, steps 5 and 8 | Section 5.2 Review Tags | Section 3.2 Review Tags |
+   | Section 12.4.5 Errata Publication, step 7 | Section 13.4.5.3 Publication | Section 12.4.5 Publication |
+   | Section 12.4.6 | stable URL provided by NENA at Section 13 Dependencies | Section 14; Table 14-1 does not list the examples URL (Reference [13]) |
+
+   Also: the Table of Contents lists "Tags" twice (Sections 3 and 4), and
+   Section 12.4.5 Document Reviews begins with an empty step 1.
+
 ---
 
 ## Associated Documents
