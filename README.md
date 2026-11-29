@@ -33,10 +33,12 @@ The content of this repository is non-normative. The templates it contains are n
 * [LICENSE.md](templates/LICENSE.md) - The template license for the repository.
 * [CHANGELOG.md](templates/CHANGELOG.md) - The template CHANGELOG for the repository.
 * [.github/ISSUE_TEMPLATE](templates/.github/ISSUE_TEMPLATE) - Template GitHub issue templates, one per issue type.
+* [.gitignore](templates/.gitignore) - The template .gitignore for the repository.
 * [README.md](README.md) - This document.
 * [NOTICE.md](NOTICE.md)- Notice for this repository.
 * [LICENSE.md](LICENSE.md) - License  for the repository.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
+* [.gitignore](.gitignore) - Files excluded from version control for this repository.
 
 ---
 
