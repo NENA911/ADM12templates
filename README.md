@@ -111,6 +111,15 @@ On publication (Sections 3.1, 7, and 12.4.5):
 
 Only release tags are permitted on `main` (Section 3.3).
 
+### Cross-Repository References
+
+References to an Artifact in another NENA repository use a GitHub permalink
+to a release tag (document version or Artifact version tag), never a branch
+or an untagged commit. This includes Git submodules and Git LFS references.
+Before publication, a Development Branch may reference a Development Branch
+or review tag; these references are updated to release tags at publication
+(Section 11).
+
 ---
 
 ## Owner
