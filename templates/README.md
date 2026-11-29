@@ -13,6 +13,7 @@
 * [Contributing](#contributing)
 * [Associated Documents](#associated-documents)
 * [Other References](#other-references)
+* [License](#license)
 * [NENA Ethics & Code of Conduct Policy](#nena-ethics--code-of-conduct-policy)
 * [NENA Intellectual Property Rights & Antitrust Policy](#nena-intellectual-property-rights--antitrust-policy)
 
@@ -104,6 +105,13 @@ terms of the [Apache License 2.0](LICENSE.md).
 - <mark>Other Reference</mark>
 - <mark>Other Reference</mark>
 - <mark>Other Reference</mark>
+
+---
+
+## License
+
+This repository is licensed under the [Apache License 2.0](LICENSE.md).
+See [NOTICE.md](NOTICE.md) for the copyright and license notice.
 
 ---
 
