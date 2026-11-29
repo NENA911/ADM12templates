@@ -96,39 +96,20 @@ Repository Owner reviews every issue and provides feedback.
 
 ## Contributing
 
-The NENA Interface Specification Development Working Group welcomes contributions from anyone and 
-everyone. There are many ways you can contribute to this repository.
+Contact the [Repository Contacts](mailto:adm12templates-contacts@nena.org) with questions about this
+repository. To report a problem or suggest a change, see [Issues](#issues).
 
-The best way to contribute is to join the Interface Specification Development Working Group and 
-to submit comments while documents are under revision or review. More information at https://www.nena.org/page/Join_ISDWG.
+Contributions follow NENA-ADM-012.2 Section 12.4.3:
 
-* Suggest enhancements or code changes as GitHub issues.
-* Report potential bugs to GitHub issues.
-* Contribute code, as pull requests, to the repository. If you are new
-  to GitHub, [Git and GitHub Tutorials #4](https://www.youtube.com/watch?v=nT8KGYVurIU) 
-  provides a good overview of creating forks and pulls to contribute.
-
-### Contribute code improvements
-
-1. Make sure you have a [GitHub account](https://github.com/signup/free).
-2. [Fork](https://help.github.com/articles/fork-a-repo) the repo on GitHub.
-3. Clone this repository to your local machine.
-4. Create a new feature branch on your local machine.
-    * The name of the branch doesn't matter, but as a best practice use a 
-      descriptive name like "updated-PrePostStreetName-domain".
-5. Write code to add an enhancement or fix a problem.
-    * Document your code.
-    * Make commits of logical units.
-    * Use [clear and descriptive commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
-6. Test your code.
-
-### Submitting changes
-1. Push the changes in your feature branch to your repository.
-2. Submit a [pull request](https://help.github.com/articles/using-pull-requests).
-
-### License of contributed code
-By contributing your code, you agree to license your contribution under the 
-terms of the [Apache License 2.0](LICENSE.md).
+1. Fork this repository to your own GitHub account (Contributor Repository).
+2. Create a Feature Branch in your fork. The name is up to you;
+   `feature/<description>` is common.
+3. Commit your changes to the Feature Branch. Do not edit CHANGELOG.md.
+4. Open a Pull Request from your Feature Branch to the Development Branch
+   for the NENA document version (`dev/<STD-VER>`, e.g., `dev/NENA-STA-010.4`),
+   not `main`. In the description, identify the entity requesting the change
+   and include a proposed CHANGELOG entry. Enable squash commits.
+5. Notify the NENA Working Group that owns the document version.
 
 ---
 
