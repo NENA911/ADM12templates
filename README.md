@@ -45,7 +45,7 @@ The content of this repository is non-normative. The templates it contains are n
 When creating a new artifact repository, authors should include the four 
 markdown files found in the `templates` directory in the root of the 
 repository. Each template file MUST be customized in accordance with 
-NENA-ADM-012.2-2026.
+NENA-ADM-012.2-202Y.
 
 ---
 
@@ -138,7 +138,7 @@ Specification Development Working Group:
 
 ## Associated Documents
 
-- NENA-ADM-012.2-2026 - NENA Rules for Use of Version Control Repositories
+- NENA-ADM-012.2-202Y - NENA Rules for Use of Version Control Repositories
 
 ---
 
