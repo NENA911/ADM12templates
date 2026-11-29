@@ -201,6 +201,20 @@ Specification Development Working Group:
    the Development Branch, update Table 14-1 to reference it, and remove the
    misplaced tag from the Main Branch.
 
+5. **Repository notifications and Owner contact (Sections 2 and 2.1).**
+   Section 2 requires the Repository Owner to watch "all activity," and
+   Section 2.1 separately requires each Repository Contact to do so. In
+   practice the Owner is the working group's chair or co-chairs, who may not
+   use GitHub. The apparent intent is that at least two people representing
+   the Owner always receive repository activity. Separately, Section 2.1
+   requires a NENA-maintained distribution list for Repository Contacts but
+   not for the Owner, so Owner contact information defaults to individual
+   chair email addresses that go stale when chairs change. Proposed
+   clarification: "At least two individuals, drawn from the Repository Owner
+   or its designated Repository Contacts, SHALL receive notifications for all
+   activity on the repository. The Repository Owner's contact information
+   SHALL be a NENA-maintained working group distribution list."
+
 ---
 
 ## Associated Documents
