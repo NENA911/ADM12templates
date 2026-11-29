@@ -50,8 +50,12 @@ To create or update a NENA repository, copy the entire contents of the
 `templates` folder, including `.github/` and `.gitignore`, into the root of
 the repository. Then customize each file in accordance with NENA-ADM-012.2-202Y:
 
-1. **README.md**: Replace every highlighted placeholder. A hidden comment under
-   each heading quotes the governing NENA-ADM-012.2 rule.
+Placeholders appear in three forms: highlighted text (`<mark>`) in README.md,
+`[yyyy]` in NOTICE.md, and `NENA-XXX-000.0-YYYY - v0.0.0` in CHANGELOG.md.
+Replace all of them. Hidden comments (`<!-- -->`) quote the governing
+NENA-ADM-012.2 rule for each section; leave them in place for future editors.
+
+1. **README.md**: Replace every highlighted placeholder.
    * Normative Status: keep one of the two statements (Section 8).
    * Issues: keep Option A (GitHub Issues accepted) or Option B (not accepted)
      (Section 6.1). If Option B, delete the `.github/ISSUE_TEMPLATE` folder.
