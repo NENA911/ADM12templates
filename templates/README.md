@@ -71,7 +71,10 @@ Prior releases are available from the repository's release tags.
 
 ## Issues
 
-<!-- NENA-ADM-012.2 Section 6.1: Anybody may create an issue. Issues SHOULD be assigned a label corresponding to one of the allowed Issue types. GitHub Issues SHALL NOT be used as a substitute for formal comments. The Repository Owner SHALL shepherd all GitHub Issues received through the appropriate process and SHALL provide or facilitate feedback for all GitHub Issues received. Update the Issues link below to this repository. -->
+<!-- NENA-ADM-012.2 Section 6.1: Anybody may create an issue. Issues SHOULD be assigned a label corresponding to one of the allowed Issue types. GitHub Issues SHALL NOT be used as a substitute for formal comments. The Repository Owner SHALL shepherd all GitHub Issues received through the appropriate process and SHALL provide or facilitate feedback for all GitHub Issues received. Keep ONE of the two options below and delete the other: Option A if this repository accepts GitHub Issues (update the Issues link), Option B if it does not. -->
+
+<mark>**Option A: GitHub Issues accepted**</mark>
+
 Found a bug or want to suggest an enhancement? Check out previously logged
 <mark>[Issues](https://github.com/NENA911/NG911GISDataModel/issues)</mark>. If you don't see
 what you're looking for, feel free to submit a new issue. Anyone may submit
@@ -92,6 +95,12 @@ Issues within the scope of an active working group charter are addressed by
 that working group. Issues outside that scope may result in a Future Work
 item, a NENA Issue Submission Form (ISF), an erratum, or a corrigendum. The
 Repository Owner reviews every issue and provides feedback.
+
+<mark>**Option B: GitHub Issues not accepted**</mark>
+
+This repository does not accept GitHub Issues. To report a problem or
+suggest a change, contact the <mark>[Repository Contacts](mailto:repository-contacts@nena.org)</mark>
+or submit a NENA Issue Submission Form (ISF) to [crm@nena.org](mailto:crm@nena.org).
 
 ---
 
