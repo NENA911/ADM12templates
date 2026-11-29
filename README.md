@@ -156,6 +156,16 @@ Specification Development Working Group:
    Also: the Table of Contents lists "Tags" twice (Sections 3 and 4), and
    Section 12.4.5 Document Reviews begins with an empty step 1.
 
+4. **Review tag applied to the Main Branch.** The tag
+   `NENA-ADM-012.2-working-group-review-1` was applied to the Main Branch
+   (commit `3b80954`), before the repository restructure on
+   `dev/NENA-ADM-012.2`. Section 3.2 requires review tags on the Development
+   Branch, and Section 3.3 prohibits tags other than release tags on the Main
+   Branch. Table 14-1 links to this tag, so readers reach outdated content.
+   Proposed resolution: the Repository Contacts apply the next review tag to
+   the Development Branch, update Table 14-1 to reference it, and remove the
+   misplaced tag from the Main Branch.
+
 ---
 
 ## Associated Documents
