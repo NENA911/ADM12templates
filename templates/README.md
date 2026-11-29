@@ -69,7 +69,7 @@ This repository is owned by the
 
 <!-- NENA-ADM-012.2 Section 7: Each release SHALL be recorded in a CHANGELOG.md file in the repository. Prior version history is available by browsing release tags. -->
 Each release of this repository is recorded in [CHANGELOG.md](CHANGELOG.md), most recent first.
-Prior releases are available from the repository's release tags.
+Prior releases are available from the repository's <mark>[release tags](https://github.com/NENA911/REPOSITORY-NAME/tags)</mark>.
 
 ---
 
@@ -80,7 +80,7 @@ Prior releases are available from the repository's release tags.
 <mark>**Option A: GitHub Issues accepted**</mark>
 
 Found a bug or want to suggest an enhancement? Check out previously logged
-<mark>[Issues](https://github.com/NENA911/NG911GISDataModel/issues)</mark>. If you don't see
+<mark>[Issues](https://github.com/NENA911/REPOSITORY-NAME/issues)</mark>. If you don't see
 what you're looking for, feel free to submit a new issue. Anyone may submit
 an issue; NENA working group membership is not required.
 
