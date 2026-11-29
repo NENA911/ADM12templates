@@ -5,6 +5,7 @@ This repository contains template markdown files for use with NENA artifact repo
 ---
 ## Table of Contents
 
+* [Normative Status](#normative-status)
 * [Folders and Files](#folders-and-files)
 * [Usage](#usage)
 * [Owner](#owner)
@@ -16,6 +17,12 @@ This repository contains template markdown files for use with NENA artifact repo
 * [License](#license)
 * [NENA Ethics & Code of Conduct Policy](#nena-ethics--code-of-conduct-policy)
 * [NENA Intellectual Property Rights & Antitrust Policy](#nena-intellectual-property-rights--antitrust-policy)
+
+---
+
+## Normative Status
+
+The content of this repository is non-normative. The templates it contains are non-normative templates as described in NENA-ADM-012.2 Section 5. NENA-ADM-012.2 is authoritative.
 
 ---
 

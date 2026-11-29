@@ -6,6 +6,7 @@
 ---
 ## Table of Contents
 
+* [Normative Status](#normative-status)
 * [Folders and Files](#folders-and-files)
 * [Usage](#usage)
 * [Owner](#owner)
@@ -17,6 +18,15 @@
 * [License](#license)
 * [NENA Ethics & Code of Conduct Policy](#nena-ethics--code-of-conduct-policy)
 * [NENA Intellectual Property Rights & Antitrust Policy](#nena-intellectual-property-rights--antitrust-policy)
+
+---
+
+## Normative Status
+
+<!-- NENA-ADM-012.2 Section 8: Repositories SHOULD be the authoritative and normative source for the content for any Artifact. If a repository is not normative, the repository README.md file and the associated NENA document(s) MUST explicitly declare the non-normative status of the repository. Keep ONE of the two statements below and delete the other. -->
+<mark>The content of this repository is normative. This repository is the authoritative source for the Artifacts defined by the associated NENA document(s).</mark>
+
+<mark>The content of this repository is non-normative. The associated NENA document(s) are authoritative.</mark>
 
 ---
 
