@@ -159,9 +159,7 @@ Prior releases are available from the repository's [release tags](https://github
 
 ## Issues
 
-Found a bug or want to suggest an enhancement? Check out previously logged
-[Issues](https://github.com/NENA911/ADM12templates/issues). If you don't see
-what you're looking for, feel free to submit a new issue. Anyone may submit
+Found a bug or want to suggest an enhancement? Feel free to submit a new issue. Anyone may submit
 an issue; NENA working group membership is not required.
 
 Issues are labeled with one of the following types:
