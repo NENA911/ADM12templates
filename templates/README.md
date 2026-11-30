@@ -31,13 +31,20 @@
 ---
 
 ## Folders and Files
-* [README.md](README.md) - This document.
-* [.github/ISSUE_TEMPLATE](.github/ISSUE_TEMPLATE) - GitHub issue templates, one per NENA-ADM-012.2 Section 6.1 issue type. Delete this folder if the repository does not accept GitHub Issues.
-* [.github/pull_request_template.md](.github/pull_request_template.md) - Pull request template prompting for NENA-ADM-012.2 Sections 1.5 and 12.4.3 information.
+
+* [.github/](.github)
+  * [ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE) - GitHub issue templates, one per NENA-ADM-012.2 Section 6.1 issue type. Delete this folder if the repository does not accept GitHub Issues.
+    * [contribution.md](.github/ISSUE_TEMPLATE/contribution.md)
+    * [editorial.md](.github/ISSUE_TEMPLATE/editorial.md)
+    * [feature-request.md](.github/ISSUE_TEMPLATE/feature-request.md)
+    * [fix.md](.github/ISSUE_TEMPLATE/fix.md)
+    * [technical-support.md](.github/ISSUE_TEMPLATE/technical-support.md)
+  * [pull_request_template.md](.github/pull_request_template.md) - Pull request template prompting for NENA-ADM-012.2 Sections 1.5 and 12.4.3 information.
 * [.gitignore](.gitignore) - Files excluded from version control. Uncomment the language sections that apply.
-* [NOTICE.md](NOTICE.md) - Notice for this repository.
-* [LICENSE.md](LICENSE.md) - License for the repository.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
+* [LICENSE.md](LICENSE.md) - License for the repository.
+* [NOTICE.md](NOTICE.md) - Notice for this repository.
+* [README.md](README.md) - This document.
 
 ---
 
