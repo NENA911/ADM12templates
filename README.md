@@ -99,42 +99,6 @@ Repository Contacts:
 
 Topics for this repository: `nena`, `nena-adm-012`.
 
-### Review and Release Tags
-
-During each review cycle (Section 3.2), the Development Branch Maintainer tags
-the candidate commit on the Development Branch, never on `main`:
-
-* `<NENA-DOC>-<review>-<#>` at the start of the review, e.g.,
-  `NENA-STA-010.3.1-working-group-review-1`
-* `<NENA-DOC>-<review>-<#>-complete` after comment resolution
-
-`<review>` is `working-group-review`, `all-committee-review`, or `public-review`.
-`<NENA-DOC>` is the document number without the year.
-
-On publication (Sections 3.1, 7, and 12.4.5):
-
-1. The Development Branch Maintainer adds the CHANGELOG.md entry on the
-   Development Branch.
-2. The Development Branch is merged into `main` by Pull Request.
-3. The Repository Contacts tag the release commit on `main` with the Artifact
-   version tag (e.g., `v2.3.1`), noting the document version in the tag
-   description.
-4. The Repository Contacts tag the same commit with the document version tag
-   (e.g., `NENA-STA-010.3f-2021`).
-5. The Repository Contacts publish a GitHub Release using the document
-   version tag, not the Artifact version tag.
-
-Only release tags are permitted on `main` (Section 3.3).
-
-### Cross-Repository References
-
-References to an Artifact in another NENA repository use a GitHub permalink
-to a release tag (document version or Artifact version tag), never a branch
-or an untagged commit. This includes Git submodules and Git LFS references.
-Before publication, a Development Branch may reference a Development Branch
-or review tag; these references are updated to release tags at publication
-(Section 11).
-
 ---
 
 ## Owner
