@@ -1,0 +1,41 @@
+# .gitignore for the ADM12templates repository
+# NENA-ADM-012.2 Section 10. Based on templates/.gitignore.
+
+# --- Operating system files ---
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editors and IDEs ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Microsoft Office lock files ---
+~$*
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Local environment and secrets ---
+.env
+
+# --- Python (uncomment if used) ---
+# __pycache__/
+# *.py[cod]
+# .venv/
+# venv/
+# *.egg-info/
+# build/
+# dist/
+
+# --- Node.js (uncomment if used) ---
+# node_modules/
+# npm-debug.log*
+
+# --- Repository-specific ---
