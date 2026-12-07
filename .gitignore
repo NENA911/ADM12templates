@@ -1,10 +1,5 @@
-# .gitignore template for NENA repositories
-# NENA-ADM-012.2 Section 10: Repositories SHOULD include a .gitignore file
-# that follows best practices.
-#
-# Keep the common sections. Uncomment the language sections that apply to
-# this repository. Add repository-specific entries at the end.
-# Derived from existing NENA911 repositories (NG911GISDataModel, NENANRS).
+# .gitignore for the ADM12templates repository
+# NENA-ADM-012.2 Section 10. Based on templates/.gitignore.
 
 # --- Operating system files ---
 .DS_Store
