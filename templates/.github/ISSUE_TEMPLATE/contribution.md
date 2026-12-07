@@ -20,10 +20,6 @@ assignees: ''
 
 <!-- Why is this change needed? -->
 
-## Proposed CHANGELOG entry
-
-<!-- Optional. -->
-
 ## Additional context
 
 <!-- Screenshots, links, or anything else that helps. -->
