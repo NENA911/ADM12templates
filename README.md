@@ -1,6 +1,6 @@
 # NENA-ADM-012 Repository Templates
 
-This repository contains template markdown files for use with NENA artifact repositories.
+This repository contains template files for use with NENA artifact repositories.
 
 ---
 ## Table of Contents
@@ -42,13 +42,13 @@ The content of this repository is non-normative. The templates it contains are n
     * [pull_request_template.md](templates/.github/pull_request_template.md) - Template pull request template.
   * [.gitignore](templates/.gitignore) - Template .gitignore.
   * [CHANGELOG.md](templates/CHANGELOG.md) - Template CHANGELOG.
-  * [LICENSE.md](templates/LICENSE.md) - Template license.
-  * [NOTICE.md](templates/NOTICE.md) - Template license notice.
+  * [LICENSE.txt](templates/LICENSE.txt) - Template license.
+  * [NOTICE.txt](templates/NOTICE.txt) - Template license notice.
   * [README.md](templates/README.md) - Template README.
 * [.gitignore](.gitignore) - Files excluded from version control for this repository.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for this repository.
-* [LICENSE.md](LICENSE.md) - License for this repository.
-* [NOTICE.md](NOTICE.md) - Notice for this repository.
+* [LICENSE.txt](LICENSE.txt) - License for this repository.
+* [NOTICE.txt](NOTICE.txt) - Notice for this repository.
 * [README.md](README.md) - This document.
 
 ---
@@ -60,7 +60,7 @@ To create or update a NENA repository, copy the entire contents of the
 the repository. Then customize each file in accordance with NENA-ADM-012.2-202Y:
 
 Placeholders appear in three forms: highlighted text (`<mark>`) in README.md,
-`[yyyy]` in NOTICE.md, and `NENA-XXX-000.0-YYYY - v0.0.0` in CHANGELOG.md.
+`[yyyy]` in NOTICE.txt, and `NENA-XXX-000.0-YYYY - v0.0.0` in CHANGELOG.md.
 Replace all of them. Hidden comments (`<!-- -->`) quote the governing
 NENA-ADM-012.2 rule for each section; leave them in place for future editors.
 
@@ -69,9 +69,9 @@ NENA-ADM-012.2 rule for each section; leave them in place for future editors.
    * Issues: keep Option A (GitHub Issues accepted) or Option B (not accepted)
      (Section 6.1). If Option B, delete the `.github/ISSUE_TEMPLATE` folder.
 2. **CHANGELOG.md**: Record each release (Sections 7 and 10.4).
-3. **NOTICE.md**: Replace `[yyyy]` with the current year, and update it with
+3. **NOTICE.txt**: Replace `[yyyy]` with the current year, and update it with
    any change to the Artifact (Section 10.3).
-4. **LICENSE.md**: Leave unchanged unless a different license has been
+4. **LICENSE.txt**: Leave unchanged unless a different license has been
    approved by the DSC and NENA legal counsel (Section 9).
 5. **.gitignore**: Uncomment the language sections that apply and add any
    repository-specific entries (Section 10).
@@ -254,8 +254,8 @@ None.
 
 ## License
 
-This repository is licensed under the [Apache License 2.0](LICENSE.md).
-See [NOTICE.md](NOTICE.md) for the copyright and license notice.
+This repository is licensed under the [Apache License 2.0](LICENSE.txt).
+See [NOTICE.txt](NOTICE.txt) for the copyright and license notice.
 
 ---
 
