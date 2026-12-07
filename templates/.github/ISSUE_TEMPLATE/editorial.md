@@ -14,7 +14,6 @@ assignees: ''
 
 ## Current text
 
-
 ## Proposed text
 
 ## Additional context

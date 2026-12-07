@@ -43,7 +43,7 @@
 * [.gitignore](.gitignore) - Files excluded from version control. Uncomment the language sections that apply.
 * [CHANGELOG.md](CHANGELOG.md) - Changelog for the repository.
 * [LICENSE.txt](LICENSE.txt) - License for the repository.
-* [NOTICE.txt](NOTICE.txt) - Notice for this repository.
+* [NOTICE.txt](NOTICE.txt) - Notice for the repository.
 * [README.md](README.md) - This document.
 
 ---
