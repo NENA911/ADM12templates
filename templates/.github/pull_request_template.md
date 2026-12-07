@@ -10,10 +10,6 @@
 
 ## Summary of changes
 
-## Proposed CHANGELOG entry
-
-<!-- Section 12.4.3: Propose the entry here. Do not edit CHANGELOG.md directly. -->
-
 ## Checklist
 
 - [ ] Squash commits enabled
