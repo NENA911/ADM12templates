@@ -82,14 +82,13 @@ Prior releases are available from the repository's <mark>[release tags](https://
 
 ## Issues
 
-<!-- NENA-ADM-012.2 Section 6.1: Anybody may create an issue. Issues SHOULD be assigned a label corresponding to one of the allowed Issue types. GitHub Issues SHALL NOT be used as a substitute for formal comments. The Repository Owner SHALL shepherd all GitHub Issues received through the appropriate process and SHALL provide or facilitate feedback for all GitHub Issues received. Keep ONE of the two options below and delete the other: Option A if this repository accepts GitHub Issues (update the Issues link), Option B if it does not. -->
+<!-- NENA-ADM-012.2 Section 6.1: Anybody may create an issue. Issues SHOULD be assigned a label corresponding to one of the allowed Issue types. GitHub Issues SHALL NOT be used as a substitute for formal comments. The Repository Owner SHALL shepherd all GitHub Issues received through the appropriate process and SHALL provide or facilitate feedback for all GitHub Issues received. Keep ONE of the two options below and delete the other: Option A if this repository accepts GitHub Issues, Option B if it does not. -->
 
 <mark>**Option A: GitHub Issues accepted**</mark>
 
-Found a bug or want to suggest an enhancement? Check out previously logged
-<mark>[Issues](https://github.com/NENA911/REPOSITORY-NAME/issues)</mark>. If you don't see
-what you're looking for, feel free to submit a new issue. Anyone may submit
-an issue; NENA working group membership is not required.
+Found a bug or want to suggest an enhancement? Feel free to submit a new
+issue. Anyone may submit an issue; NENA working group membership is not
+required.
 
 Issues are labeled with one of the following types:
 
