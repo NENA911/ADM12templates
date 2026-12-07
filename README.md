@@ -12,7 +12,6 @@ This repository contains template files for use with NENA artifact repositories.
 * [Change Log](#change-log)
 * [Issues](#issues)
 * [Contributing](#contributing)
-* [Known Issues](#known-issues)
 * [Associated Documents](#associated-documents)
 * [Other References](#other-references)
 * [License](#license)
@@ -160,83 +159,6 @@ Contributions follow NENA-ADM-012.2 Section 12.4.3:
    not `main`. In the description, identify the entity requesting the change
    and include a proposed CHANGELOG entry. Enable squash commits.
 5. Notify the NENA Working Group that owns the document version.
-
----
-
-## Known Issues
-
-Open items in the NENA-ADM-012.2 draft for resolution by the Interface
-Specification Development Working Group:
-
-1. **Optional use of GitHub Issues (Section 6.1).** Section 6.1 permits
-   working groups to use GitHub Issues for discussion beyond the Artifacts
-   (MAY), and Section 10.1 refers to "whether GitHub Issues are accepted,"
-   but Sections 2 and 6.1 impose unconditional Repository Owner duties for
-   all Issues received. Proposed clarification: "Repository Owners MAY
-   disable GitHub Issues; if Issues are enabled, the following requirements
-   apply." The README template's Issues section offers both options pending
-   resolution.
-
-2. **Errata branch naming (Section 12.4.5).** Errata/Corrigenda Process
-   Initialization step 4 requires the branch to be named `errata/<STD-VER>`,
-   but its example is `corrigendum/NENA-STA-010.3f`. The working group should
-   either correct the example to `errata/NENA-STA-010.3f` or, since footnote 3
-   distinguishes errata from corrigenda, specify both prefixes (`errata/` for
-   errata, `corrigendum/` for corrigenda).
-
-3. **Stale cross-references and structure.** The following internal
-   references do not match the draft's current section numbering:
-
-   | Location | Current text | Should reference |
-   |---|---|---|
-   | Section 1 | see Section "Readme" | Section 10.1 README.md Contents |
-   | Section 1.2 (Git Terms) | specified in section 14.1 | Git Terms table in Section 15 |
-   | Section 10 | Example templates are provided in Section 13 | Section 14 Dependencies (Table 14-1) |
-   | Section 10.1 | as presented in the template above | No template appears in the document; reference Table 14-1 |
-   | Section 10.2 | per Section 8 Licensing Terms | Section 9 Licensing Terms |
-   | Section 10.2, 10.3 | template introduced in Section 13 Dependencies | Section 14 Dependencies |
-   | Section 10.4 | Artifact described in Section 13 | Section 14 Dependencies |
-   | Section 12.1 | Section 16 Abbreviations, Terms, and Definitions | Section 15 |
-   | Section 12.4.5 Document Reviews, steps 5 and 8 | Section 5.2 Review Tags | Section 3.2 Review Tags |
-   | Section 12.4.5 Errata Publication, step 7 | Section 13.4.5.3 Publication | Section 12.4.5 Publication |
-   | Section 12.4.6 | stable URL provided by NENA at Section 13 Dependencies | Section 14; Table 14-1 does not list the examples URL (Reference [13]) |
-
-   Also: the Table of Contents lists "Tags" twice (Sections 3 and 4), and
-   Section 12.4.5 Document Reviews begins with an empty step 1.
-
-4. **Review tag applied to the Main Branch.** The tag
-   `NENA-ADM-012.2-working-group-review-1` was applied to the Main Branch
-   (commit `3b80954`), before the repository restructure on
-   `dev/NENA-ADM-012.2`. Section 3.2 requires review tags on the Development
-   Branch, and Section 3.3 prohibits tags other than release tags on the Main
-   Branch. Table 14-1 links to this tag, so readers reach outdated content.
-   Proposed resolution: the Repository Contacts apply the next review tag to
-   the Development Branch, update Table 14-1 to reference it, and remove the
-   misplaced tag from the Main Branch.
-
-5. **Repository notifications and Owner contact (Sections 2 and 2.1).**
-   Section 2 requires the Repository Owner to watch "all activity," and
-   Section 2.1 separately requires each Repository Contact to do so. In
-   practice the Owner is the working group's chair or co-chairs, who may not
-   use GitHub. The apparent intent is that at least two people representing
-   the Owner always receive repository activity. Separately, Section 2.1
-   requires a NENA-maintained distribution list for Repository Contacts but
-   not for the Owner, so Owner contact information defaults to individual
-   chair email addresses that go stale when chairs change. Proposed
-   clarification: "At least two individuals, drawn from the Repository Owner
-   or its designated Repository Contacts, SHALL receive notifications for all
-   activity on the repository. The Repository Owner's contact information
-   SHALL be a NENA-maintained working group distribution list."
-
-6. **Squash merges and review tag traceability (Sections 3.2 and 12.4.5).**
-   Publication squash-merges the Development Branch into the Main Branch and
-   then deletes the Development Branch. Review-tagged commits remain
-   reachable through their tags but are not part of the Main Branch history,
-   so there is no Git-level link between the final review-complete commit
-   and the release commit. Publication steps that follow the last review
-   (CHANGELOG.md entry, version identifiers) also mean the release commit
-   can differ from the reviewed commit. The working group should decide
-   whether this requires clarification.
 
 ---
 
